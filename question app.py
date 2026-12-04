@@ -41,6 +41,11 @@ questions = [
         "options": ["Only classify data", "Generate new content (text, images, etc.)", "Only store data", "Only optimize hardware"],
         "correct": 1
     }
+{
+        "question": "What is the use of AI?",
+        "options": ["moderization", "Only store data", "Only optimize hardware", "simplification"],
+        "correct": 1
+    }
 ]
 
 def clear_screen():
