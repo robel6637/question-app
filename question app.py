@@ -17,7 +17,7 @@ questions = [
         "correct": 1
     },
     {
-        "question": "Deep Learning is mainly based on which technology?",
+        "question": "On which technology is Deep Learning mainly based?",
         "options": ["Decision Trees", "Neural Networks", "Rule-based systems", "Genetic Algorithms"],
         "correct": 1
     },
